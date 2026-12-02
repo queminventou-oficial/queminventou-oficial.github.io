@@ -1,0 +1,20 @@
+:root{--fundo:#1f1711;--placa:#2a1f17;--ouro:#f6d98b;--ouro2:#c9a24a;--texto:#efe6d2;--suave:#bfae8c}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 50% 0,#3a2a1d,var(--fundo) 60%);color:var(--texto);
+  font-family:"Crimson Text",Georgia,"Times New Roman",serif;font-size:19px;line-height:1.6;min-height:100vh}
+.pagina{max-width:720px;margin:0 auto;padding:48px 20px 64px}
+header{text-align:center;margin-bottom:36px}
+header img{width:112px;height:112px;border-radius:50%;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+h1{font-family:"Libre Baskerville",Georgia,serif;font-weight:400;color:var(--ouro);letter-spacing:.06em;font-size:30px;margin:18px 0 6px}
+h2{font-family:"Libre Baskerville",Georgia,serif;font-weight:400;color:var(--ouro);font-size:21px;margin:34px 0 8px}
+.sub{color:var(--suave);font-style:italic;margin:0}
+.orn{color:var(--ouro2);margin:14px 0 0}
+a{color:var(--ouro)}
+.links{display:flex;flex-direction:column;gap:12px;margin:28px auto;max-width:420px}
+.links a{display:block;text-align:center;padding:13px 16px;border:1px solid var(--ouro2);border-radius:10px;
+  background:var(--placa);color:var(--ouro);text-decoration:none;letter-spacing:.04em}
+.links a:hover{background:#3a2a1d}
+.doc{background:var(--placa);border:1px solid rgba(201,162,74,.35);border-radius:14px;padding:8px 26px 24px}
+ul{padding-left:22px}
+footer{text-align:center;color:var(--suave);font-size:15px;margin-top:40px}
+footer a{margin:0 8px}
